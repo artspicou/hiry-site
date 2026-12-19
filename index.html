@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HIRY Student Advisor — study at a UK university</title>
-<meta name="description" content="HIRY Student Advisor helps international students choose a UK university and course and apply. Free, personal support from first question to enrolment.">
+<title>HIRY Student Advisor — study for a UK degree while you work</title>
+<meta name="description" content="Free advice for people living in the UK who want to study for a degree. HIRY helps you choose a course, check Student Finance eligibility and apply.">
 <link rel="icon" type="image/png" href="hiry-mark.png">
 <link rel="apple-touch-icon" href="hiry-mark.png">
-<meta name="claude:search" content="Website of HIRY Student Advisor, a UK university admissions advisory service. Students pick a city, browse universities and courses, and send a short application with their name and phone. Blue and orange brand, Roboto type, university finder with apply form.">
+<meta name="claude:search" content="Website of HIRY Student Advisor, a UK university admissions advisory service. For people living in the UK: subjects, Student Finance, universities and a short application form. Blue and orange brand, Roboto type, university finder with apply form.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -40,7 +40,7 @@ nav .btn{padding:10px 18px;min-height:44px;display:inline-flex;align-items:cente
 <a href="#top" aria-label="HIRY Student Advisor home">
 <svg viewBox="120 88 560 152" role="img" aria-label="HIRY Student Advisor"><circle cx="200" cy="158" r="28" fill="#FD7E00"/><path d="M148 230 A52 46 0 0 1 252 230 Z" fill="#FD7E00"/><rect x="128" y="227" width="144" height="6" rx="2" fill="#FD7E00"/><path d="M178 132 L178 146 Q200 139 222 146 L222 132 Z" fill="#024DC0"/><path d="M200 106 L246 124 L200 142 L154 124 Z" fill="#024DC0"/><path d="M240 127 L240 150" stroke="#024DC0" stroke-width="5" stroke-linecap="round"/><text x="292" y="200" font-family="Roboto,Arial,sans-serif" font-weight="700" font-size="104" fill="#024DC0">HIRY</text><text x="296" y="232" font-family="Roboto,Arial,sans-serif" font-weight="500" font-size="22" letter-spacing="4" fill="#FD7E00">STUDENT ADVISOR</text></svg>
 </a>
-<nav><a href="#find">Universities</a><a href="#how">How it works</a><a href="#partners">For universities</a><a href="#about">About us</a><a class="btn" href="#find">Apply now</a></nav>
+<nav><a href="#study">What to study</a><a href="#funding">Student Finance</a><a href="#find">Universities</a><a href="#partners">For universities</a><a class="btn" href="#top" data-open="1">Free advice</a></nav>
 </div></header>
 
 <style>
@@ -61,52 +61,102 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 </style>
 <section class="hero" id="top"><div class="w">
 <div>
-<h1>Your place at a UK university starts here</h1>
-<p>Choose a city, compare universities and courses, and send one short request. A personal HIRY student advisor then guides you through documents and the application, step by step.</p>
-<ul class="pts"><li>Free advice for students</li><li>One advisor for each student</li><li>Help with every document</li></ul>
+<h1>Study for a UK degree while you work</h1>
+<p>Free advice for people who live in the UK. We help you choose a course, check whether Student Finance can pay your tuition, and apply, step by step.</p>
+<ul class="pts"><li>Free advice</li><li>Help with Student Finance</li><li>Flexible study around work</li></ul>
 <a class="bcpill" href="#certified"><span class="bcdot" aria-hidden="true">✓</span>British Council certified agent</a>
 </div>
 <form class="finder" id="quick">
-<h2>Find your university</h2>
-<p class="sub">Pick a city and a subject. We show what is available.</p>
+<h2>Check your options</h2>
+<p class="sub">Pick a city and a subject. Your advisor calls you back for free.</p>
 <label for="qCity">City</label>
 <select id="qCity"></select>
 <label for="qSubj">Subject</label>
 <select id="qSubj"></select>
-<button class="btn" type="submit">Show universities</button>
+<button class="btn" type="submit">Get free advice</button>
 </form>
 </div></section>
 
 <style>
+#study{padding:60px 0;background:var(--soft)}
+.lead2{color:var(--mute);margin:10px 0 24px;max-width:760px;font-size:17px}
+.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.subj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.subj b{font-size:18px;color:var(--blue)}
+:root[data-theme=dark] .subj b{color:#7FA8F0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .subj b{color:#7FA8F0}}
+.subj p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.subj .lnk{align-self:flex-start;background:none;border:0;padding:6px 0;min-height:44px;color:var(--ort);font-weight:700;cursor:pointer;font-size:15px}
+.levels{margin-top:18px;font-size:15px;color:var(--mute)}
+#funding{padding:64px 0}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:start;margin-top:22px}
+.fbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.fbox h3{font-size:20px;margin-bottom:10px;color:var(--blue)}
+.fbox ul{margin:0;padding-left:20px}.fbox li{margin:0 0 8px}
+.lle{background:var(--blue);color:#fff;border-radius:16px;padding:22px}
+.lle h3{font-size:20px;margin-bottom:8px}.lle p{margin:0 0 10px;opacity:.93}
+.lle .tag{display:inline-block;background:var(--or);color:var(--btnink);font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.small{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr}}
 #find{padding:60px 0;background:var(--soft)}
-.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
-.note{font-size:13px;color:var(--mute)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:12px}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;font-weight:500}
-.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.chip span{opacity:.7;margin-left:6px;font-weight:400}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
-.uni{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px 22px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
-.ph{margin:0 -22px 6px;position:relative;aspect-ratio:16/9;background:var(--soft)}
-.ph img{width:100%;height:100%;object-fit:cover;display:block}
-.ph figcaption{position:absolute;right:0;bottom:0;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:3px 8px;border-top-left-radius:8px}
-.uni .city{font-size:13px;font-weight:700;color:var(--ort)}
-.uni h3{font-size:21px;color:var(--blue)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.uni{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.uni .tag{align-self:flex-start;font-size:12px;font-weight:700;color:var(--btnink);background:var(--or);border-radius:999px;padding:3px 10px}
+.uni h3{font-size:22px;color:var(--blue)}
 :root[data-theme=dark] .uni h3{color:#7FA8F0}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .uni h3{color:#7FA8F0}}
 .uni p{margin:0;color:var(--mute);font-size:15px}
-.courses{display:flex;flex-direction:column;gap:8px;margin-top:auto}
-.course{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:8px}
-.course small{display:block;color:var(--mute);font-size:13px}
-.course .btn{padding:8px 14px;min-height:44px;font-size:14px;flex:none}
-.findnote{color:var(--mute);margin:-6px 0 18px;max-width:760px}
-.empty{padding:30px;text-align:center;color:var(--mute);background:var(--card);border-radius:16px}
+.cities{display:flex;flex-wrap:wrap;gap:6px}
+.cities span{font-size:13px;font-weight:500;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.uni ul{margin:0;padding-left:18px;color:var(--ink);font-size:15px;columns:2;column-gap:20px}
+.uni ul li{margin:0 0 4px;break-inside:avoid}
+.uni .btn{align-self:flex-start;margin-top:6px}
+.others{margin-top:26px}
+.others h3{font-size:20px;margin-bottom:12px}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px}
+.names span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;font-weight:500}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.uni ul{columns:1}}
 </style>
+<section id="study"><div class="w">
+<h2>What you can study</h2>
+<p class="lead2">Popular subject areas for adults living in the UK. Your advisor confirms the exact courses, campuses, entry requirements and start dates.</p>
+<div class="subs" id="subs"></div>
+<p class="levels">Study levels: foundation year, CertHE, bachelor's degrees (BA, BSc, BEng), top-up degrees and some postgraduate courses.</p>
+</div></section>
+
+<section id="funding"><div class="w">
+<h2>Student Finance: tuition without paying upfront</h2>
+<div class="fgrid">
+<div class="fbox">
+<h3>How it works</h3>
+<ul>
+<li>If you are eligible, Student Finance England can pay your tuition fees directly to the university as a loan. You pay nothing upfront.</li>
+<li>If you study in person, you may also get a Maintenance Loan to help with living costs.</li>
+<li>You repay only when your income is above the repayment threshold.</li>
+</ul>
+<h3 style="margin-top:18px">Who is usually eligible</h3>
+<ul>
+<li>You are 18 or older and live in England.</li>
+<li>You have the right immigration status, for example settled or pre-settled status.</li>
+<li>You have lived in the UK for at least 3 years before the course starts.</li>
+</ul>
+<p class="small">Your advisor checks your situation before you apply. Final decisions on funding are made by Student Finance England.</p>
+</div>
+<div class="lle">
+<span class="tag">New from January 2027</span>
+<h3>Lifelong Learning Entitlement (LLE)</h3>
+<p>For most courses starting on or after 1 January 2027, Student Finance is applied for through the new Lifelong Learning Entitlement.</p>
+<p>Funding is based on course credits, so you can also study in modules. If you have had student finance before, the amount available to you may be lower.</p>
+<p style="margin:0">We help you with the LLE application from start to finish.</p>
+</div>
+</div>
+</div></section>
+
 <section id="find"><div class="w">
-<div class="top"><h2 id="findTitle">Universities in all cities</h2></div>
-<p class="findnote">Universities we help students apply to, with popular subject areas. Your advisor confirms the current course list, entry requirements and fees. Admission decisions are made by the universities.</p>
-<div class="chips" id="chips" role="group" aria-label="Choose a city"></div>
-<div class="grid" id="grid"></div>
+<h2>Universities and colleges</h2>
+<p class="lead2">We help students apply to these universities and colleges through our UK partner network. Admission decisions are made by the universities.</p>
+<div class="feat" id="feat"></div>
+<div class="others"><h3>Also available</h3><div class="names" id="names"></div></div>
 </div></section>
 
 <style>
@@ -122,10 +172,10 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 <section id="how"><div class="w">
 <h2>How it works</h2>
 <div class="steps">
-<div class="step"><i>1</i><b>Choose</b><p>Pick a city, a university and a course that fits your goals.</p></div>
-<div class="step"><i>2</i><b>Send a request</b><p>Leave your name and phone number. It takes one minute.</p></div>
-<div class="step"><i>3</i><b>Meet your advisor</b><p>Your personal advisor calls you, checks your eligibility and plans the documents.</p></div>
-<div class="step"><i>4</i><b>Get your offer</b><p>We prepare and submit the application with you and stay with you until enrolment.</p></div>
+<div class="step"><i>1</i><b>Tell us your goal</b><p>Choose a subject and a city. It takes one minute.</p></div>
+<div class="step"><i>2</i><b>Eligibility check</b><p>Your advisor calls you and checks your status, years in the UK, previous study and English.</p></div>
+<div class="step"><i>3</i><b>Apply</b><p>We prepare the application, the documents and the entry interview or test with you.</p></div>
+<div class="step"><i>4</i><b>Funding and enrolment</b><p>We help with your Student Finance application and stay with you until your first day.</p></div>
 </div>
 </div></section>
 
@@ -141,11 +191,11 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 </style>
 <section id="partners"><div class="w">
 <h2>For universities</h2>
-<p class="lead">HIRY LTD is a UK-registered student recruitment company. We work with universities and their appointed agents to bring motivated, well-prepared international students, and we follow the National Code of Ethical Practice for UK Education Agents.</p>
+<p class="lead">HIRY LTD is a UK-registered student recruitment company. We work with universities and their appointed agents to bring motivated, well-prepared students who live in the UK, many of them adults returning to education. We follow the National Code of Ethical Practice for UK Education Agents.</p>
 <div class="pgrid">
 <div><b>Certified staff</b><p>Our lead advisor holds the British Council UK knowledge agent certificate (code 125325, valid to December 2028).</p></div>
-<div><b>Pre-checked applicants</b><p>We check academic background, English level, documents and budget before an application is submitted.</p></div>
-<div><b>Honest course matching</b><p>Students choose courses that fit their goals and profile. We never promise admission or visa outcomes.</p></div>
+<div><b>Pre-checked applicants</b><p>We check residency status, Student Finance eligibility, previous study, English level and documents before an application is submitted.</p></div>
+<div><b>Honest course matching</b><p>Students choose courses that fit their goals and profile. We never promise admission or funding outcomes.</p></div>
 <div><b>Transparent with students</b><p>Students know we may receive commission from universities. Our advice to students is free.</p></div>
 <div><b>Data protection</b><p>We handle personal data under UK GDPR and share it only with the student's consent.</p></div>
 <div><b>Clear complaints process</b><p>Every complaint is logged and answered within a fixed time frame.</p></div>
@@ -169,14 +219,14 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 <section id="about"><div class="w">
 <div>
 <h2>Who we are</h2>
-<p>HIRY is a UK student recruitment company. Universities work with us to reach motivated students. Students work with us as their student advisor: we help them choose, prepare documents and apply.</p>
+<p>HIRY is a UK student recruitment company. We help people who live in the UK get a degree while they work: choosing a course, checking Student Finance eligibility, preparing documents and applying.</p>
 <p>Every student gets one advisor who knows their case from the first call to the first day of study.</p>
 <p>HIRY LTD is registered in England and Wales. Our advisors work from Chișinău, Moldova.</p>
 <div class="person"><div class="ava" aria-hidden="true">NS</div><div><b>Nicolae Senciuc</b><span>Director and lead advisor · British Council certified agent</span></div></div>
 <p>Write to us: <a href="mailto:info@hiry.co.uk" style="color:#fff;font-weight:700">info@hiry.co.uk</a></p>
 </div>
 <div class="fig">
-<div><b>For students</b>Choice of university and course, documents, application, follow-up.</div>
+<div><b>For students</b>Course choice, Student Finance, documents, application, follow-up.</div>
 <div><b>For universities</b>Pre-checked applicants who are ready to apply.</div>
 <div><b>One advisor</b>A single person handles each student from start to finish.</div>
 <div><b>UK company</b>HIRY LTD, registered in England and Wales.</div>
@@ -242,14 +292,19 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between
 <div class="box">
 <button class="x" id="close" aria-label="Close">×</button>
 <form id="apply" novalidate>
-<h3 id="dTitle">Apply</h3>
-<div class="pick" id="pick"></div>
-<p style="font-size:13px;color:var(--mute);margin:-4px 0 12px">✓ Handled by a British Council certified agent. Admission decisions are made by the university.</p>
+<h3 id="dTitle">Get free advice</h3>
+<p style="font-size:13px;color:var(--mute);margin:4px 0 14px">✓ Handled by a British Council certified agent. Admission and funding decisions are made by the university and Student Finance England.</p>
+<div class="two">
+<div><label for="dCity">City</label><select id="dCity"></select></div>
+<div><label for="dSubj">Subject</label><select id="dSubj"></select></div>
+</div>
+<label for="dUni">University or college (optional)</label>
+<select id="dUni"></select>
 <div class="two">
 <div><label for="fn">First name</label><input type="text" id="fn" autocomplete="given-name" required></div>
 <div><label for="ln">Last name</label><input type="text" id="ln" autocomplete="family-name" required></div>
 </div>
-<label for="ph">Phone (with country code)</label>
+<label for="ph">Phone</label>
 <input type="tel" id="ph" autocomplete="tel" placeholder="+44 7700 900000" required>
 <label class="ok"><input type="checkbox" id="agree"> <span>I agree that HIRY may contact me about my application and store my details for this purpose, as described in the <a href="privacy.html" target="_blank" style="color:inherit;text-decoration:underline">Privacy Policy</a>.</span></label>
 <input type="text" name="website" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
@@ -259,48 +314,51 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between
 <div class="done" id="done" hidden>
 <div class="tick">✓</div>
 <h3>Thank you!</h3>
-<p>Your request has been received. Your HIRY student advisor will call you soon.</p>
-<button class="btn" id="again">Back to universities</button>
+<p>Your request has been received. Your HIRY advisor will call you soon to check your options for free.</p>
+<button class="btn" id="again">Close</button>
 </div>
 </div>
 </div>
 
 <script>
 {
-const U=[
-{n:"University of East London",p:"uel",a:"Jvdc",l:"CC BY-SA 2.0",c:"London",d:"Campuses in Stratford and Docklands, strong in business, health and computing.",k:["Business Management","Computing","Health and Social Care","Psychology"]},
-{n:"Middlesex University",p:"middlesex",a:"Steve Cadman",l:"CC BY-SA 2.0 UK",c:"London",d:"North London campus with a large international community.",k:["Business Management","Accounting and Finance","Computing","Psychology"]},
-{n:"London Metropolitan University",p:"londonmet",a:"Alan Stanton",l:"CC BY-SA 2.0",c:"London",d:"Central location in Holloway, many evening and flexible options.",k:["Business Management","Computing","Health and Social Care"]},
-{n:"University of Greenwich",p:"greenwich",a:"Colin",l:"CC BY-SA 4.0",c:"London",d:"Historic riverside campus in Greenwich.",k:["Business Management","Accounting and Finance","Construction Management"]},
-{n:"Birmingham City University",p:"bcu",a:"Bs0u10e01",l:"CC BY-SA 4.0",c:"Birmingham",d:"City-centre campus with a focus on practical, career-led study.",k:["Business Management","Computing","Construction Management","Health and Social Care"]},
-{n:"Aston University",p:"aston",a:"Johand2222",l:"CC BY-SA 3.0",c:"Birmingham",d:"Compact campus in the heart of Birmingham.",k:["Business Management","Accounting and Finance","Psychology"]},
-{n:"University College Birmingham",p:"ucb",a:"UCB01",l:"CC BY-SA 4.0",c:"Birmingham",d:"Known for business, hospitality and health courses.",k:["Business Management","Health and Social Care"]},
-{n:"Manchester Metropolitan University",p:"mmu",a:"Ardfern",l:"CC BY-SA 4.0",c:"Manchester",d:"One of the largest student cities in the UK.",k:["Business Management","Computing","Psychology","Accounting and Finance"]},
-{n:"University of Salford",p:"salford",a:"Ian Roberts",l:"CC BY-SA 2.0",c:"Manchester",d:"Campus close to MediaCityUK and Manchester centre.",k:["Computing","Health and Social Care","Construction Management"]},
-{n:"Leeds Beckett University",p:"beckett",a:"Chemical Engineer",l:"CC BY-SA 4.0",c:"Leeds",d:"Two campuses in a lively, affordable student city.",k:["Business Management","Computing","Psychology"]},
-{n:"Leeds Trinity University",p:"trinity",a:"Chemical Engineer",l:"CC BY-SA 4.0",c:"Leeds",d:"Small, friendly university with city-centre teaching.",k:["Business Management","Health and Social Care","Psychology"]}
+const S=[
+["Business and Management","Management, marketing, HR, entrepreneurship and tourism management."],
+["Accounting and Finance","Bookkeeping, financial management, tax and budgeting."],
+["Health and Social Care","Care work, health and care management, community support."],
+["Psychology and Mental Health","Psychology, counselling and mental health support."],
+["Law and Criminology","Criminology, law, forensic investigation and emergency services."],
+["Computing, IT and Cyber Security","Computing, software and web development, networks and cyber security."],
+["Digital Marketing and Media","Digital marketing, digital media and content."],
+["Creative Arts, Design and Games","Graphic design, film, animation, games art and games design."],
+["Fashion","Fashion, fashion management and marketing."],
+["Music","Commercial music and music business management."],
+["Hospitality and Tourism","Hotels, travel, events and tourism management."],
+["Construction and Engineering","Construction management and engineering."],
+["Education and Early Childhood","Early childhood and youth education."],
+["Sport","Sport, physical activity and sports science."]
 ];
+const F=[
+{n:"NCG (Newcastle College Group)",c:["London","Birmingham","Leeds","Leicester"],d:"Flexible format on many courses: one day online and one day on campus, so you can keep working.",k:["Business and Management","Accounting and Finance","Computing and IT","Cyber Security and Networking","Software and Web Development","Digital Media","Health and Social Care","Mental Health Support","Esports and Game Design","Travel, Tourism and Hospitality"]},
+{n:"University of Wales Trinity Saint David (UWTSD)",c:["London","Birmingham","Cardiff","Swansea"],d:"A wide range of practical degrees with campuses in England and Wales.",k:["Business and Management","Accounting and Finance","Computing and IT","Health and Social Care","Health and Care Management","Social Care and Community Support","Early Childhood and Youth","Hospitality and Tourism","Law, Criminology and Emergency Services","Sport","Psychology and Counselling","Creative Arts, Design and Media"]}
+];
+const O=["Anglia Ruskin University (ARU)","Arden University","BPP University","Coventry University","David Game Higher Education","Global Banking School (GBS)","LCCM","London College of Contemporary Arts (LCCA)","London Metropolitan University","London School of Commerce (LSC)","Northumbria University","Oxford Brookes University","QA Higher Education","Solent University","Swansea University","University for the Creative Arts (UCA)","University of Cumbria","University of South Wales","University of the West of Scotland (UWS)"];
+const C=["London","Birmingham","Manchester","Leeds","Leicester","Nottingham","Newcastle","Cardiff","Swansea","Other"];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const cities=[...new Set(U.map(u=>u.c))];
-const subjects=[...new Set(U.flatMap(u=>u.k))].sort();
-let city="All",subj="All",sel=null;
-$("qCity").innerHTML=['All cities',...cities].map((c,i)=>`<option value="${i?esc(c):"All"}">${esc(c)}</option>`).join('');
-$("qSubj").innerHTML=['All subjects',...subjects].map((c,i)=>`<option value="${i?esc(c):"All"}">${esc(c)}</option>`).join('');
-function chips(){
-  $("chips").innerHTML=['All',...cities].map(c=>{const n=c==="All"?U.length:U.filter(u=>u.c===c).length;return `<button class="chip" data-c="${esc(c)}" aria-pressed="${c===city}">${c==="All"?"All cities":esc(c)}<span>${n}</span></button>`}).join('');
-}
-function render(){
-  chips();
-  const list=U.filter(u=>(city==="All"||u.c===city)&&(subj==="All"||u.k.includes(subj)));
-  $("findTitle").textContent=(subj!=="All"?subj+" · ":"")+(city==="All"?"Universities in all cities":"Universities in "+city);
-  $("grid").innerHTML=list.length?list.map(u=>`<article class="uni"><figure class="ph"><img src="img/${u.p}.jpg" alt="${esc(u.n)} campus" loading="lazy" width="800" height="450"><figcaption>Photo: ${esc(u.a)} · ${esc(u.l)} · Wikimedia Commons</figcaption></figure><span class="city">${esc(u.c)}</span><h3>${esc(u.n)}</h3><p>${esc(u.d)}</p><div class="courses">${u.k.filter(k=>subj==="All"||k===subj).map(k=>`<div class="course"><div>${esc(k)}<small>Popular subject area</small></div><button class="btn" data-u="${esc(u.n)}" data-k="${esc(k)}">Apply</button></div>`).join('')}</div></article>`).join(''):`<div class="empty">No universities match this choice yet. Try another city or subject.</div>`;
-}
-$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;city=b.dataset.c;$("qCity").value=city;render()});
-$("quick").addEventListener("submit",e=>{e.preventDefault();city=$("qCity").value;subj=$("qSubj").value;render();$("find").scrollIntoView()});
-$("grid").addEventListener("click",e=>{const b=e.target.closest("[data-u]");if(!b)return;sel={u:b.dataset.u,k:b.dataset.k,c:U.find(x=>x.n===b.dataset.u).c};open()});
-function open(){$("pick").innerHTML=`<b>${esc(sel.u)}</b>, ${esc(sel.c)}<br>${esc(sel.k)}`;$("apply").hidden=false;$("done").hidden=true;$("err").style.display="none";$("dlg").classList.add("on");setTimeout(()=>$("fn").focus(),50)}
+const opt=(a,first)=>(first?`<option value="">${first}</option>`:"")+a.map(x=>`<option>${esc(x)}</option>`).join("");
+$("qCity").innerHTML=opt(C,"Any city");$("qSubj").innerHTML=opt(S.map(x=>x[0]),"Not sure yet");
+$("dCity").innerHTML=opt(C,"Any city");$("dSubj").innerHTML=opt(S.map(x=>x[0]),"Not sure yet");
+$("dUni").innerHTML=opt([...F.map(f=>f.n),...O],"No preference");
+$("subs").innerHTML=S.map(x=>`<div class="subj"><b>${esc(x[0])}</b><p>${esc(x[1])}</p><button class="lnk" data-s="${esc(x[0])}">Get free advice →</button></div>`).join("");
+$("feat").innerHTML=F.map(f=>`<article class="uni"><span class="tag">Most popular</span><h3>${esc(f.n)}</h3><div class="cities">${f.c.map(c=>`<span>${esc(c)}</span>`).join("")}</div><p>${esc(f.d)}</p><ul>${f.k.map(k=>`<li>${esc(k)}</li>`).join("")}</ul><button class="btn" data-u="${esc(f.n)}">Get free advice</button></article>`).join("");
+$("names").innerHTML=O.map(o=>`<span>${esc(o)}</span>`).join("");
+function open(o){o=o||{};$("dCity").value=o.c||"";$("dSubj").value=o.s||"";$("dUni").value=o.u||"";$("apply").hidden=false;$("done").hidden=true;$("err").style.display="none";$("dlg").classList.add("on");setTimeout(()=>$("fn").focus(),50)}
 function shut(){$("dlg").classList.remove("on")}
+$("quick").addEventListener("submit",e=>{e.preventDefault();open({c:$("qCity").value,s:$("qSubj").value})});
+$("subs").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b)open({s:b.dataset.s})});
+$("feat").addEventListener("click",e=>{const b=e.target.closest("[data-u]");if(b)open({u:b.dataset.u})});
+document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();open()}));
 $("close").addEventListener("click",shut);$("again").addEventListener("click",shut);
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")shut()});
 addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
@@ -309,13 +367,12 @@ $("apply").addEventListener("submit",async e=>{
   e.preventDefault();
   const fn=$("fn").value.trim(),ln=$("ln").value.trim(),ph=$("ph").value.trim();
   if(!fn||!ln||ph.replace(/\D/g,"").length<7||!$("agree").checked){$("err").textContent="Please fill in your name, phone number and tick the box.";$("err").style.display="block";return}
-  const b=e.submitter||$("apply").querySelector("button[type=submit],.btn");if(b)b.disabled=true;
-  const body=new URLSearchParams({firstName:fn,lastName:ln,phone:ph,university:sel.u,city:sel.c,course:sel.k,consent:"yes",website:$("hp").value});
+  const b=e.submitter||$("apply").querySelector("button[type=submit]");if(b)b.disabled=true;
+  const body=new URLSearchParams({firstName:fn,lastName:ln,phone:ph,university:$("dUni").value||"No preference",city:$("dCity").value||"Any city",course:$("dSubj").value||"Not sure yet",consent:"yes",website:$("hp").value});
   try{await fetch(EP,{method:"POST",mode:"no-cors",body})}catch(x){if(b)b.disabled=false;$("err").textContent="Connection problem. Please try again or write to info@hiry.co.uk.";$("err").style.display="block";return}
   if(b)b.disabled=false;
   $("apply").reset();$("apply").hidden=true;$("done").hidden=false;
 });
-render();
 }
 </script>
 </body>
