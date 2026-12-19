@@ -40,7 +40,7 @@ nav .btn{padding:10px 18px;min-height:44px;display:inline-flex;align-items:cente
 <a href="#top" aria-label="HIRY Student Advisor home">
 <svg viewBox="120 88 560 152" role="img" aria-label="HIRY Student Advisor"><circle cx="200" cy="158" r="28" fill="#FD7E00"/><path d="M148 230 A52 46 0 0 1 252 230 Z" fill="#FD7E00"/><rect x="128" y="227" width="144" height="6" rx="2" fill="#FD7E00"/><path d="M178 132 L178 146 Q200 139 222 146 L222 132 Z" fill="#024DC0"/><path d="M200 106 L246 124 L200 142 L154 124 Z" fill="#024DC0"/><path d="M240 127 L240 150" stroke="#024DC0" stroke-width="5" stroke-linecap="round"/><text x="292" y="200" font-family="Roboto,Arial,sans-serif" font-weight="700" font-size="104" fill="#024DC0">HIRY</text><text x="296" y="232" font-family="Roboto,Arial,sans-serif" font-weight="500" font-size="22" letter-spacing="4" fill="#FD7E00">STUDENT ADVISOR</text></svg>
 </a>
-<nav><a href="#find">Universities</a><a href="#how">How it works</a><a href="#about">About us</a><a class="btn" href="#find">Apply now</a></nav>
+<nav><a href="#find">Universities</a><a href="#how">How it works</a><a href="#partners">For universities</a><a href="#about">About us</a><a class="btn" href="#find">Apply now</a></nav>
 </div></header>
 
 <style>
@@ -50,6 +50,7 @@ nav .btn{padding:10px 18px;min-height:44px;display:inline-flex;align-items:cente
 .hero h1{font-size:clamp(34px,5.4vw,56px);font-weight:900;margin-bottom:18px}
 .hero p{font-size:18px;max-width:34em;opacity:.92;margin:0 0 26px}
 .pts{display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;margin:0;list-style:none;font-weight:500}
+.bcpill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px 9px 10px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:15px;text-decoration:none}.bcpill:hover{background:rgba(255,255,255,.2)}.bcdot{width:24px;height:24px;border-radius:50%;background:var(--or);color:var(--btnink);display:grid;place-items:center;font-size:14px}
 .pts li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--or);margin-right:8px}
 .finder{background:var(--card);color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 50px rgba(0,20,60,.3)}
 .finder h2{font-size:24px;margin-bottom:6px}.finder .sub{color:var(--mute);margin:0 0 18px;font-size:15px}
@@ -63,6 +64,7 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 <h1>Your place at a UK university starts here</h1>
 <p>Choose a city, compare universities and courses, and send one short request. A personal HIRY student advisor then guides you through documents and the application, step by step.</p>
 <ul class="pts"><li>Free advice for students</li><li>One advisor for each student</li><li>Help with every document</li></ul>
+<a class="bcpill" href="#certified"><span class="bcdot" aria-hidden="true">✓</span>British Council certified agent</a>
 </div>
 <form class="finder" id="quick">
 <h2>Find your university</h2>
@@ -97,10 +99,12 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 .course{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:8px}
 .course small{display:block;color:var(--mute);font-size:13px}
 .course .btn{padding:8px 14px;min-height:44px;font-size:14px;flex:none}
+.findnote{color:var(--mute);margin:-6px 0 18px;max-width:760px}
 .empty{padding:30px;text-align:center;color:var(--mute);background:var(--card);border-radius:16px}
 </style>
 <section id="find"><div class="w">
 <div class="top"><h2 id="findTitle">Universities in all cities</h2></div>
+<p class="findnote">Universities we help students apply to, with popular subject areas. Your advisor confirms the current course list, entry requirements and fees. Admission decisions are made by the universities.</p>
 <div class="chips" id="chips" role="group" aria-label="Choose a city"></div>
 <div class="grid" id="grid"></div>
 </div></section>
@@ -126,9 +130,37 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 </div></section>
 
 <style>
+#partners{padding:64px 0}
+#partners .lead{font-size:18px;max-width:760px;margin:12px 0 26px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pgrid div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pgrid b{display:block;color:var(--blue);font-size:17px;margin-bottom:6px}
+.pgrid p{margin:0;color:var(--mute);font-size:15px}
+.pcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section id="partners"><div class="w">
+<h2>For universities</h2>
+<p class="lead">HIRY LTD is a UK-registered student recruitment company. We work with universities and their appointed agents to bring motivated, well-prepared international students, and we follow the National Code of Ethical Practice for UK Education Agents.</p>
+<div class="pgrid">
+<div><b>Certified staff</b><p>Our lead advisor holds the British Council UK knowledge agent certificate (code 125325, valid to December 2028).</p></div>
+<div><b>Pre-checked applicants</b><p>We check academic background, English level, documents and budget before an application is submitted.</p></div>
+<div><b>Honest course matching</b><p>Students choose courses that fit their goals and profile. We never promise admission or visa outcomes.</p></div>
+<div><b>Transparent with students</b><p>Students know we may receive commission from universities. Our advice to students is free.</p></div>
+<div><b>Data protection</b><p>We handle personal data under UK GDPR and share it only with the student's consent.</p></div>
+<div><b>Clear complaints process</b><p>Every complaint is logged and answered within a fixed time frame.</p></div>
+</div>
+<div class="pcta">
+<a class="btn" href="mailto:info@hiry.co.uk?subject=University%20partnership%20with%20HIRY" style="text-decoration:none;display:inline-flex;align-items:center">Partner with us</a>
+<a class="btn2" href="commitments.html">Our commitments</a>
+</div>
+</div></section>
+
+<style>
 #about{background:var(--blue);color:#fff;padding:60px 0}
 #about .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 #about p{font-size:17px;opacity:.93;margin:14px 0 0}
+.person{display:flex;gap:14px;align-items:center;margin-top:22px;background:var(--blue-d);border-radius:14px;padding:14px 16px}.ava{width:52px;height:52px;border-radius:50%;background:var(--or);color:var(--btnink);font-weight:900;display:grid;place-items:center;flex:none}.person b{display:block;font-size:17px}.person span{font-size:14px;opacity:.85}
 .fig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .fig div{background:var(--blue-d);border-radius:14px;padding:20px}
 .fig b{display:block;font-size:20px;color:var(--or);margin-bottom:4px}
@@ -139,6 +171,8 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 <h2>Who we are</h2>
 <p>HIRY is a UK student recruitment company. Universities work with us to reach motivated students. Students work with us as their student advisor: we help them choose, prepare documents and apply.</p>
 <p>Every student gets one advisor who knows their case from the first call to the first day of study.</p>
+<p>HIRY LTD is registered in England and Wales. Our advisors work from Chișinău, Moldova.</p>
+<div class="person"><div class="ava" aria-hidden="true">NS</div><div><b>Nicolae Senciuc</b><span>Director and lead advisor · British Council certified agent</span></div></div>
 <p>Write to us: <a href="mailto:info@hiry.co.uk" style="color:#fff;font-weight:700">info@hiry.co.uk</a></p>
 </div>
 <div class="fig">
@@ -150,10 +184,43 @@ select,input[type=text],input[type=tel],input[type=email]{width:100%;min-height:
 </div></section>
 
 <style>
+#certified{padding:64px 0;background:var(--soft)}
+#certified .w{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center}
+#certified h2{color:var(--blue)}
+#certified p{font-size:17px;margin:14px 0 0}
+.certfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0}
+.certfacts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.certfacts small{display:block;color:var(--mute);font-size:13px}
+.certfacts b{font-size:17px}
+.certlinks{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn2{display:inline-flex;align-items:center;min-height:46px;padding:12px 20px;border-radius:10px;border:2px solid var(--blue);color:var(--blue);font-weight:700;text-decoration:none}
+.certimg{display:block;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(2,30,80,.18);border:1px solid var(--line);background:#fff}
+.certimg img{display:block;width:100%;height:auto}
+.note{font-size:13px!important;color:var(--mute);margin-top:18px!important}
+@media(max-width:860px){#certified .w{grid-template-columns:1fr}.certimg{max-width:300px}.certfacts{gap:8px}.certfacts div{padding:10px}.certfacts b{font-size:15px}}
+</style>
+<section id="certified"><div class="w">
+<div>
+<h2>British Council certified agent</h2>
+<p>Our director and lead advisor <b>Nicolae Senciuc</b> has completed the British Council UK knowledge agent and counsellor training, passed all the assessments and agreed to the national code of ethical practice for UK education agents.</p>
+<div class="certfacts">
+<div><small>Certificate code</small><b>125325</b></div>
+<div><small>Organisation</small><b>HIRY LTD</b></div>
+<div><small>Valid until</small><b>18 Dec 2028</b></div>
+</div>
+<div class="certlinks">
+<a class="btn" href="hiry-british-council-certificate.pdf" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">View certificate</a>
+</div>
+<p class="note">The British Council does not formally endorse, accredit or validate agents and counsellors. It awards this certificate to individuals for their knowledge and awareness of the UK as a study destination.</p>
+</div>
+<a class="certimg" href="hiry-british-council-certificate.pdf" target="_blank" rel="noopener"><img src="img/bc-certificate.jpg" alt="British Council certificate of completion awarded to Nicolae Senciuc, HIRY LTD, code 125325" width="520" height="735" loading="lazy"></a>
+</div></section>
+
+<style>
 footer{padding:30px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
-<footer><div class="w"><span>© HIRY LTD · Company No. 15763836 · Registered in England and Wales</span><span><a href="mailto:info@hiry.co.uk" style="color:inherit">info@hiry.co.uk</a> · <a href="privacy.html" style="color:inherit">Privacy Policy</a></span></div></footer>
+<footer><div class="w"><span>© HIRY LTD · Company No. 15763836 · Registered in England and Wales · <a href="#certified" style="color:inherit">British Council certified agent (code 125325)</a></span><span><a href="mailto:info@hiry.co.uk" style="color:inherit">info@hiry.co.uk</a> · <a href="commitments.html" style="color:inherit">Our commitments</a> · <a href="privacy.html" style="color:inherit">Privacy Policy</a></span><span style="flex-basis:100%">Registered office: 129 Toronto Road, Portsmouth, PO2 7QD, United Kingdom</span></div></footer>
 
 <style>
 .dlg{position:fixed;inset:0;background:rgba(5,15,40,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
@@ -177,6 +244,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between
 <form id="apply" novalidate>
 <h3 id="dTitle">Apply</h3>
 <div class="pick" id="pick"></div>
+<p style="font-size:13px;color:var(--mute);margin:-4px 0 12px">✓ Handled by a British Council certified agent. Admission decisions are made by the university.</p>
 <div class="two">
 <div><label for="fn">First name</label><input type="text" id="fn" autocomplete="given-name" required></div>
 <div><label for="ln">Last name</label><input type="text" id="ln" autocomplete="family-name" required></div>
@@ -226,7 +294,7 @@ function render(){
   chips();
   const list=U.filter(u=>(city==="All"||u.c===city)&&(subj==="All"||u.k.includes(subj)));
   $("findTitle").textContent=(subj!=="All"?subj+" · ":"")+(city==="All"?"Universities in all cities":"Universities in "+city);
-  $("grid").innerHTML=list.length?list.map(u=>`<article class="uni"><figure class="ph"><img src="img/${u.p}.jpg" alt="${esc(u.n)} campus" loading="lazy" width="800" height="450"><figcaption>Photo: ${esc(u.a)} · ${esc(u.l)} · Wikimedia Commons</figcaption></figure><span class="city">${esc(u.c)}</span><h3>${esc(u.n)}</h3><p>${esc(u.d)}</p><div class="courses">${u.k.filter(k=>subj==="All"||k===subj).map(k=>`<div class="course"><div>${esc(k)}<small>BA / BSc · Undergraduate</small></div><button class="btn" data-u="${esc(u.n)}" data-k="${esc(k)}">Apply</button></div>`).join('')}</div></article>`).join(''):`<div class="empty">No universities match this choice yet. Try another city or subject.</div>`;
+  $("grid").innerHTML=list.length?list.map(u=>`<article class="uni"><figure class="ph"><img src="img/${u.p}.jpg" alt="${esc(u.n)} campus" loading="lazy" width="800" height="450"><figcaption>Photo: ${esc(u.a)} · ${esc(u.l)} · Wikimedia Commons</figcaption></figure><span class="city">${esc(u.c)}</span><h3>${esc(u.n)}</h3><p>${esc(u.d)}</p><div class="courses">${u.k.filter(k=>subj==="All"||k===subj).map(k=>`<div class="course"><div>${esc(k)}<small>Popular subject area</small></div><button class="btn" data-u="${esc(u.n)}" data-k="${esc(k)}">Apply</button></div>`).join('')}</div></article>`).join(''):`<div class="empty">No universities match this choice yet. Try another city or subject.</div>`;
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;city=b.dataset.c;$("qCity").value=city;render()});
 $("quick").addEventListener("submit",e=>{e.preventDefault();city=$("qCity").value;subj=$("qSubj").value;render();$("find").scrollIntoView()});
