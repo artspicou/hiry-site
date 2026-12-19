@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become a HIRY partner — get rewarded for every student who enrols</title>
+<meta name="description" content="Know people in the UK who want a degree? Become a HIRY partner. We do the advice, documents and application. You get a reward for every student who enrols.">
+<link rel="icon" type="image/png" href="hiry-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:#024DC0;--blue-d:#013A91;--or:#FD7E00;--ort:light-dark(#B35600,#FD7E00);--btnink:#0E1A33;--bg:light-dark(#FFFFFF,#0B1220);--soft:light-dark(#EEF3FC,#121C33);--ink:light-dark(#0E1A33,#E8EEF9);--mute:light-dark(#51607A,#9AA8C2);--line:light-dark(#D7E0EF,#24324F);--card:light-dark(#FFFFFF,#14203A)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}h2{font-size:clamp(26px,3.6vw,36px)}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+button,input,select{font:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:13px 22px;min-height:46px;font-weight:700;cursor:pointer;background:var(--or);color:var(--btnink);text-decoration:none}
+.btn:hover{filter:brightness(1.07)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;height:68px}
+header svg{height:44px;width:auto}
+nav{margin-left:auto;display:flex;gap:22px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:500}
+nav .btn{padding:10px 18px;min-height:44px}
+@media(max-width:720px){nav a:not(.btn){display:none}}
+.hero{background:var(--blue);color:#fff;padding:60px 0 66px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:440px;height:440px;border-radius:50%;background:var(--blue-d);opacity:.6}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.kick{display:inline-block;background:var(--or);color:var(--btnink);font-weight:700;font-size:14px;border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:900;margin-bottom:18px}
+.hero p{font-size:18px;opacity:.93;margin:0 0 24px;max-width:34em}
+.hero ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px;font-weight:500}
+.hero ul li::before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--or);color:var(--btnink);font-size:13px;font-weight:900;margin-right:10px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:24px}
+.stat b{display:block;font-size:20px;margin-bottom:12px}
+.stat ol{margin:0;padding-left:20px;display:grid;gap:8px}
+section{padding:60px 0}
+.soft{background:var(--soft)}
+.lead{color:var(--mute);font-size:17px;margin:10px 0 24px;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card b{display:block;color:var(--blue);font-size:17px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.step{border-top:4px solid var(--or);padding-top:14px}
+.step i{font-style:normal;color:var(--blue);font-weight:900;font-size:30px;display:block;line-height:1;margin-bottom:6px}
+.step b{display:block;font-size:17px;margin-bottom:4px}.step p{margin:0;color:var(--mute);font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.box h3{font-size:21px;color:var(--blue);margin-bottom:12px}
+.box ul{margin:0;padding-left:20px}.box li{margin:0 0 8px}
+.hl{background:var(--blue);color:#fff;border-color:var(--blue)}.hl h3{color:#fff}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;min-height:24px}
+details p{margin:10px 0 0;color:var(--mute)}
+form label{display:block;font-weight:500;font-size:14px;margin:0 0 6px}
+form input[type=text],form input[type=email],form input[type=tel],form select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);font-size:16px;margin-bottom:14px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);margin:4px 0 14px}
+.ok input{width:20px;height:20px;margin-top:2px;flex:none}
+.err{color:#D93025;font-size:14px;margin:-4px 0 12px;display:none}
+.formwrap{max-width:760px}
+.done{display:none;text-align:center;padding:30px 10px}
+.done .tick{width:64px;height:64px;border-radius:50%;background:var(--or);color:var(--btnink);font-size:34px;display:grid;place-items:center;margin:0 auto 14px}
+.small{font-size:13px;color:var(--mute)}
+footer{padding:28px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:inherit}
+@media(max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .w,.two{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}}
+@media(max-width:480px){.cards,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a href="./" aria-label="HIRY Student Advisor home"><svg viewBox="120 88 560 152" role="img" aria-label="HIRY Student Advisor"><circle cx="200" cy="158" r="28" fill="#FD7E00"/><path d="M148 230 A52 46 0 0 1 252 230 Z" fill="#FD7E00"/><rect x="128" y="227" width="144" height="6" rx="2" fill="#FD7E00"/><path d="M178 132 L178 146 Q200 139 222 146 L222 132 Z" fill="#024DC0"/><path d="M200 106 L246 124 L200 142 L154 124 Z" fill="#024DC0"/><path d="M240 127 L240 150" stroke="#024DC0" stroke-width="5" stroke-linecap="round"/><text x="292" y="200" font-family="Roboto,Arial,sans-serif" font-weight="700" font-size="104" fill="#024DC0">HIRY</text><text x="296" y="232" font-family="Roboto,Arial,sans-serif" font-weight="500" font-size="22" letter-spacing="4" fill="#FD7E00">STUDENT ADVISOR</text></svg></a>
+<nav><a href="#how">How it works</a><a href="#rewards">Rewards</a><a href="#faq">FAQ</a><a class="btn" href="#apply">Become a partner</a></nav>
+</div></header>
+
+<section class="hero"><div class="w">
+<div>
+<span class="kick">HIRY partner programme</span>
+<h1>Know people who want a UK degree? Get rewarded for every student who enrols.</h1>
+<p>You make the introduction. We do the rest: free advice, Student Finance, documents and the application.</p>
+<ul>
+<li>Competitive rewards, agreed for each university</li>
+<li>We do all the work with the student</li>
+<li>Your personal link tracks every student you refer</li>
+</ul>
+<a class="btn" href="#apply">Become a partner</a>
+</div>
+<div class="stat">
+<b>Who your students are</b>
+<ol>
+<li>Adults who live in England</li>
+<li>Settled or pre-settled status, 3+ years in the UK</li>
+<li>Want to study while they work, often funded by Student Finance</li>
+</ol>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Who our partners are</h2>
+<p class="lead">Anyone who is trusted by people who could study in the UK.</p>
+<div class="cards">
+<div class="card"><b>Community leaders</b><p>Diaspora groups, churches, community centres and online communities.</p></div>
+<div class="card"><b>Agencies</b><p>Recruitment, employment, relocation and immigration advice businesses.</p></div>
+<div class="card"><b>Advisers and teachers</b><p>Accountants, English teachers, tutors and career coaches.</p></div>
+<div class="card"><b>Friends and former students</b><p>Know someone who wants to study? Refer a friend.</p></div>
+</div>
+</div></section>
+
+<section class="soft" id="how"><div class="w">
+<h2>How it works</h2>
+<p class="lead">Five simple steps. You only need to make the introduction.</p>
+<div class="steps">
+<div class="step"><i>1</i><b>Apply</b><p>Fill in the short form below. It takes two minutes.</p></div>
+<div class="step"><i>2</i><b>Agree terms</b><p>We call you, agree your rewards in writing and send your personal link and partner kit.</p></div>
+<div class="step"><i>3</i><b>Share</b><p>Share your link or send us contacts of people who agreed to be contacted.</p></div>
+<div class="step"><i>4</i><b>We do the work</b><p>Our certified advisors guide each student to enrolment. You see the progress.</p></div>
+<div class="step"><i>5</i><b>Get paid</b><p>You receive your reward by bank transfer after the student enrols.</p></div>
+</div>
+</div></section>
+
+<section id="rewards"><div class="w">
+<h2>Rewards and what you get</h2>
+<p class="lead">Rewards are agreed individually for each university and course, and confirmed in your partner agreement.</p>
+<div class="two">
+<div class="box hl">
+<h3>How rewards are paid</h3>
+<ul>
+<li>A reward for every student you refer who enrols on a course.</li>
+<li>Paid by bank transfer after the student enrols and HIRY receives payment from the university or its appointed agent.</li>
+<li>Paid in instalments as the student progresses through the first year.</li>
+<li>If a student withdraws during the first year, unpaid instalments are cancelled and paid ones may be returned.</li>
+<li>Partners are responsible for their own taxes.</li>
+</ul>
+</div>
+<div class="box">
+<h3>What you get</h3>
+<ul>
+<li>Your personal link and partner code.</li>
+<li>A partner kit: ready posts in English, Russian, Ukrainian and Romanian, a leaflet and a simple guide to Student Finance and the Lifelong Learning Entitlement.</li>
+<li>One contact person at HIRY.</li>
+<li>Regular updates on every student you refer (with the student's consent).</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="soft"><div class="w">
+<h2>Our standards</h2>
+<p class="lead">We work to the National Code of Ethical Practice for UK Education Agents, and so do our partners.</p>
+<div class="cards">
+<div class="card"><b>Free British Council training</b><p>Within 3 months, complete the free <a href="https://agent-counsellor-ukhub.britishcouncil.org" target="_blank" rel="noopener">British Council UK agent training</a>.</p></div>
+<div class="card"><b>Honest information</b><p>Never promise admission, funding or results. Send questions to us.</p></div>
+<div class="card"><b>Consent first</b><p>Share someone's contact details only if they agreed to be contacted.</p></div>
+<div class="card"><b>No fees to students</b><p>Our advice is free. Partners never charge students for referrals.</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>Questions</h2>
+<div style="margin-top:20px;max-width:860px">
+<details><summary>How much is the reward?</summary><p>It depends on the university and course. We agree the amount with you in writing before you start, and you see it for each university in your partner agreement.</p></details>
+<details><summary>When do I get paid?</summary><p>After the student enrols and HIRY receives payment from the university or its appointed agent. Payments are made in instalments during the first year of study.</p></details>
+<details><summary>Do I need to be a company?</summary><p>No. Individuals and companies can both become partners. You are responsible for your own taxes.</p></details>
+<details><summary>Do students pay anything?</summary><p>No. Our advice and application support are free for students.</p></details>
+<details><summary>Who can be a student?</summary><p>Adults who live in England and have the right immigration status, usually settled or pre-settled status with 3 or more years in the UK. We check each case.</p></details>
+<details><summary>Can I be based outside the UK?</summary><p>Yes, if you know people who live in England and want to study.</p></details>
+</div>
+</div></section>
+
+<section class="soft" id="apply"><div class="w"><div class="formwrap">
+<h2>Become a HIRY partner</h2>
+<p class="lead">Tell us about you. We reply within 2 working days.</p>
+<form id="pform" novalidate>
+<div class="fgrid">
+<div><label for="fn">First name</label><input type="text" id="fn" autocomplete="given-name"></div>
+<div><label for="ln">Last name</label><input type="text" id="ln" autocomplete="family-name"></div>
+<div><label for="em">Email</label><input type="email" id="em" autocomplete="email"></div>
+<div><label for="ph">Phone or WhatsApp</label><input type="tel" id="ph" autocomplete="tel" placeholder="+44 7700 900000"></div>
+<div><label for="org">Company or organisation (optional)</label><input type="text" id="org" autocomplete="organization"></div>
+<div><label for="kind">You are</label><select id="kind"><option>Community leader or group</option><option>Recruitment or employment agency</option><option>Adviser, accountant or teacher</option><option>Former student or friend</option><option>Other</option></select></div>
+<div><label for="place">City and country</label><input type="text" id="place" placeholder="London, UK"></div>
+<div><label for="aud">How many people can you reach?</label><select id="aud"><option>Up to 100</option><option>100–1,000</option><option>1,000–10,000</option><option>More than 10,000</option></select></div>
+<div><label for="ch">Main channels</label><input type="text" id="ch" placeholder="Facebook group, Telegram, office, events"></div>
+<div><label for="st">Students you could refer per intake</label><select id="st"><option>1–5</option><option>6–20</option><option>More than 20</option><option>Not sure yet</option></select></div>
+</div>
+<label for="src">How did you hear about us? (optional)</label><input type="text" id="src">
+<label class="ok"><input type="checkbox" id="agree"> <span>I agree that HIRY may contact me about the partner programme and store my details for this purpose, as described in the <a href="privacy.html" target="_blank" style="color:inherit">Privacy Policy</a>.</span></label>
+<input type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="err" id="err">Please fill in your name, email, phone and tick the box.</p>
+<button class="btn" type="submit">Send my application</button>
+<p class="small" style="margin-top:12px">HIRY LTD reviews every application. Rewards apply only under a signed partner agreement.</p>
+</form>
+<div class="done" id="done">
+<div class="tick">✓</div>
+<h3>Thank you!</h3>
+<p>We received your application and will contact you within 2 working days.</p>
+</div>
+</div></div></section>
+
+<footer><div class="w"><span>© HIRY LTD · Company No. 15763836 · Registered in England and Wales</span><span><a href="./">Home</a> · <a href="commitments.html">Our commitments</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:info@hiry.co.uk">info@hiry.co.uk</a></span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const EP="https://script.google.com/macros/s/AKfycbzRTp8S_YcAx3iY0sFqeu1hwUPmEhB8cAberEY-CcvZE04qrI-vQwrR-DziqVzbqv7F/exec";
+$("pform").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const err=t=>{$("err").textContent=t;$("err").style.display="block"};
+  if(!v("fn")||!v("ln")||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("em"))||v("ph").replace(/\D/g,"").length<7||!$("agree").checked){err("Please fill in your name, email, phone and tick the box.");return}
+  const b=e.submitter;if(b)b.disabled=true;
+  const body=new URLSearchParams({type:"partner",firstName:v("fn"),lastName:v("ln"),email:v("em"),phone:v("ph"),org:v("org"),kind:$("kind").value,place:v("place"),audience:$("aud").value,channels:v("ch"),students:$("st").value,source:v("src"),consent:"yes",website:$("hp").value});
+  try{await fetch(EP,{method:"POST",mode:"no-cors",body})}catch(x){if(b)b.disabled=false;err("Connection problem. Please try again or write to info@hiry.co.uk.");return}
+  $("pform").style.display="none";$("done").style.display="block";
+});
+}
+</script>
+</body>
+</html>
