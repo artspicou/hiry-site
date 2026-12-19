@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — HIRY Student Advisor</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/hiry-mark.png">
+<script>
+(function(){
+  var p=location.pathname.toLowerCase();
+  if(p.indexOf('/apply')===0||p.indexOf('/universit')===0||p.indexOf('/courses')===0||p.indexOf('/program')===0){location.replace('/#study');}
+  else if(p.indexOf('/partner')===0||p.indexOf('/agent')===0||p.indexOf('/recruit')===0){location.replace('/partners.html');}
+})();
+</script>
+<style>
+body{margin:0;font:16px/1.6 Roboto,Arial,sans-serif;background:#024DC0;color:#fff;min-height:100vh;display:grid;place-items:center;padding:20px;box-sizing:border-box}
+main{max-width:560px;text-align:center}
+h1{font-size:34px;margin:0 0 10px}
+p{opacity:.92;margin:0 0 22px}
+a.btn{display:inline-flex;align-items:center;min-height:46px;padding:12px 22px;border-radius:10px;background:#FD7E00;color:#0E1A33;font-weight:700;text-decoration:none;margin:4px}
+a.lnk{color:#fff}
+</style>
+</head>
+<body>
+<main>
+<img src="/hiry-mark.png" alt="" width="72" height="72" style="margin-bottom:14px">
+<h1>This page has moved</h1>
+<p>The page you are looking for is no longer here. You can find courses, Student Finance information and free advice on our home page.</p>
+<a class="btn" href="/#study">See courses and get free advice</a>
+<a class="btn" href="/">Go to the home page</a>
+<p style="margin-top:22px;font-size:14px">Questions? <a class="lnk" href="mailto:info@hiry.co.uk">info@hiry.co.uk</a></p>
+</main>
+</body>
+</html>
